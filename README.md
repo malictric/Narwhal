@@ -8,7 +8,7 @@
 
 ## Tentang Project
 
-Dokumentasi uji simulasi besaran arus, V=12V, R=6Ω
+Dokumentasi uji simulasi LED dipasang terbalik dan dipasang benar
 
 ## Informasi Project
 
